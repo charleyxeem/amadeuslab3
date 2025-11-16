@@ -1,0 +1,37 @@
+/* --- Quick mobile & loader fixes (added) --- */
+
+/* Keep scroll locked while loader is active */
+html.loading, html.loading body { overflow: hidden; }
+
+/* Ensure preloader smoothly fades out */
+.preloader { opacity: 1; transition: opacity .2s ease; }
+
+/* Basic responsive image constraints */
+img, video { max-width: 100%; height: auto; }
+
+/* Container padding on small screens */
+@media (max-width: 640px) {
+  .container { padding-left: 16px; padding-right: 16px; }
+  nav .navActions { gap: 8px; }
+  .hero h1 { font-size: clamp(28px, 8vw, 40px); line-height: 1.15; }
+  .hero p { font-size: clamp(14px, 4vw, 16px); }
+  .grid, .cards, .services__grid {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+  }
+  .portfolio-grid, #portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  @media (max-width: 420px) {
+    .portfolio-grid, #portfolio-grid { grid-template-columns: 1fr; }
+  }
+}
+
+/* Prevent marquee / overflowing rows from causing sideways scroll */
+body { overflow-x: hidden; }
+
+/* Safer buttons on mobile */
+button, .btn { min-height: 44px; padding: 10px 16px; }

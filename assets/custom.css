@@ -1,0 +1,678 @@
+/* About Page Customizations */
+.section-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+/* Centered underline for section titles */
+.section-title::after {
+    content: "";
+    display: block;
+    width: 40%;
+    height: 2px;
+    background: #ff9800;
+    margin: 10px auto 0;
+}
+
+/* About page: left-align title and underline */
+body[data-namespace="about"] .section-title { text-align: left; }
+body[data-namespace="about"] .section-title::after { margin: 10px 0 0; width: 80px; }
+
+/* Common centered content width on subpages */
+.content, .content__container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.content__about {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.content__about h3 {
+    line-height: 1.2;
+    margin: 0 0 1rem 0;
+}
+
+.content__about p {
+    line-height: 1.8;
+}
+
+.served-counter {
+    margin-top: 2rem;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ff9800; /* Orange color to match the theme */
+}
+
+.served-counter .plus {
+    font-size: 2rem;
+    vertical-align: super;
+}
+
+.served-counter .label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #fff;
+    margin-top: 0.5rem;
+}
+
+.expansion {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+#world-map-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    min-height: 500px; /* ensure at least 500px height */
+}
+
+#world-map-svg circle {
+    fill: #fff;
+}
+
+.banaan {
+  fill: #ff9800;
+  transition: all 2s ease;
+  box-shadow: 0 0 0 0 rgba(232, 76, 61, 0.7);
+  animation: pulse 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+
+@keyframes pulse {
+  to {
+    r: 5;
+  }
+}
+
+.clients {
+    margin-top: 4rem;
+    overflow: hidden;
+}
+
+.clients-slider {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+}
+
+.clients-slider__track {
+    display: flex;
+    animation: scroll 60s linear infinite;
+    filter: grayscale(100%);
+}
+
+.client-logo {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.875rem;
+    color: #fff;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    margin: 0 1rem;
+    border-radius: 8px;
+}
+
+.client-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Expertise slider mirrors clients slider */
+.expertise, .automation-expertise {
+    margin-top: 2rem;
+    overflow: hidden;
+}
+
+.expertise-slider, .automation-slider {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+}
+
+.expertise-slider__track, .automation-slider__track {
+    display: flex;
+    animation: scroll 60s linear infinite;
+    filter: grayscale(0%);
+}
+
+.expertise-logo, .automation-logo {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    margin: 0 1rem;
+    border-radius: 8px;
+}
+
+.expertise-logo img, .automation-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Services Page Customizations */
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    align-items: start;
+}
+
+.services__item {
+    background-color: #2a2a2a;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #444;
+}
+
+/* Placeholder area for service GIFs */
+.service__gif-holder {
+    width: 100%;
+    height: 220px;
+    margin: 0.75rem 0 1rem 0;
+    border-radius: 8px;
+    border: 1px dashed #555;
+    background: #1f1f1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.services__item h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #ff9800;
+}
+
+.services__item p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Portfolio Page Customizations */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Force 4-up grid on desktop for portfolio */
+body[data-namespace="portfolio"] .portfolio-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+@media (max-width: 1200px) {
+  body[data-namespace="portfolio"] .portfolio-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 900px) {
+  body[data-namespace="portfolio"] .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  body[data-namespace="portfolio"] .portfolio-grid { grid-template-columns: 1fr; }
+}
+
+.portfolio-card {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #444;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.portfolio-card__thumb {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.portfolio-card__title {
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* Contact Page Customizations */
+.content {
+    padding-top: 100px;
+}
+
+.about-container {
+    padding: 2rem 0;
+}
+
+.expansion__map {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.served-counter {
+    clear: both;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .expansion__map {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .expansion__map .map-svg {
+        height: 250px;
+    }
+
+    .clients-slider {
+        height: 150px;
+    }
+
+    .client-logo,
+    .expertise-logo,
+    .automation-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .services__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact-info h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.country-info {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.country-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.country-item img {
+    width: 40px;
+    border-radius: 4px;
+}
+
+.contact-form {
+    background-color: #2a2a2a;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 1 / 1; /* make the form a square container */
+    justify-self: center;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #333;
+    border: 1px solid #555;
+    border-radius: 4px;
+    color: #fff;
+}
+
+.btn-submit {
+    background-color: #ff9800;
+    color: #000;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.btn-submit:hover {
+    filter: brightness(1.1);
+}
+
+#form-status {
+    margin-top: 1rem;
+}
+
+/* Admin Styles */
+.admin-login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(1200px 600px at 20% -20%, rgba(255,152,0,.12), transparent 60%),
+                radial-gradient(1200px 600px at 120% 120%, rgba(255,152,0,.12), transparent 60%),
+                #0e0e0e;
+    overflow: hidden;
+}
+
+.login-container {
+    background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0));
+    border: 1px solid #333;
+    backdrop-filter: blur(6px);
+    padding: 2rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.45);
+}
+
+.input-row { position: relative; }
+.input-row input { padding-left: 2.4rem; }
+.input-row i { position: absolute; left: .75rem; top: 50%; transform: translateY(-50%); color: #bbb; }
+.toggle-pass { position: absolute; right: .75rem; top: 50%; transform: translateY(-50%); cursor: pointer; color: #bbb; }
+.login-container h2 { margin-bottom: 1rem; }
+
+.admin-dashboard {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #2a2a2a;
+    color: #fff;
+    height: 100vh;
+    padding: 1rem;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 1rem;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.sidebar ul li a:hover {
+    background-color: #333;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 2rem;
+}
+
+/* Admin Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+}
+
+table th, table td {
+    padding: 1rem;
+    border: 1px solid #444;
+    text-align: left;
+}
+
+table th {
+    background-color: #333;
+}
+
+/* Overrides for About page alignment and map centering */
+.expansion__map {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+#world-map-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Overlay orange highlights for key countries */
+.map-highlight {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #ff9800;
+    border-radius: 50%;
+    box-shadow: 0 0 0 0 rgba(232, 76, 61, 0.7);
+    animation: pulse 1.25s infinite cubic-bezier(0.66, 0, 0, 1);
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+/* Flag row above map */
+.map-flags {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+.map-flag-item { display: inline-flex; align-items: center; gap: .5rem; color: #fff; }
+/* Make flags consistent height without distortion */
+.map-flag-item img { height: 40px; width: auto; object-fit: contain; border-radius: 4px; border: 1px solid #333; }
+.map-flag-item span { font-weight: 600; }
+
+@media (max-width: 768px) {
+  .map-flag-item img { height: 28px; }
+}
+
+/* Preloader always on top until hidden */
+html.loading {
+    overflow: hidden;
+}
+
+.preloader {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    z-index: 9999;
+}
+
+.preloader img.navLogo { width: 64px; height: auto; }
+
+/* Add spacing under logo on non-home pages */
+body[data-namespace]:not([data-namespace="home"]) .container {
+    padding-top: 120px;
+}
+
+/* Ensure page content starts below the nav/logo and pages can scroll */
+/* Non-home pages should be scrollable */
+body[data-namespace]:not([data-namespace="home"]) {
+    overflow-y: auto !important;
+    height: auto;
+    min-height: 100vh;
+}
+body[data-namespace]:not([data-namespace="home"]) .container {
+    height: auto;
+    min-height: calc(100vh - 120px);
+}
+/* Avoid double top padding (container already handles it) */
+body[data-namespace]:not([data-namespace="home"]) main {
+    height: auto;
+    padding-top: 0;
+}
+
+/* Keep nav above decorative elements */
+nav { z-index: 1000; position: relative; }
+
+/* Decorative stamp should never cover the logo */
+.creative__stamp {
+    position: relative;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Hide old orange overlay dots on the map (About page) */
+.map-highlight { display: none !important; }
+/* Admin modern styling */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.admin-dashboard, .admin-login-page { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+:root {
+    --admin-bg: #0e0e0e;
+    --admin-panel: #1c1c1c;
+    --admin-panel-2: #2a2a2a;
+    --admin-text: #f5f5f5;
+    --admin-muted: #9aa0a6;
+    --admin-border: #333;
+    --admin-accent: #ff9800;
+}
+
+.admin-dashboard { background: var(--admin-bg); color: var(--admin-text); }
+.admin-dashboard .sidebar { width: 260px; background: var(--admin-panel); border-right: 1px solid var(--admin-border); position: sticky; top: 0; height: 100vh; }
+.admin-dashboard .sidebar h2 { color: var(--admin-text); letter-spacing: 0.04em; }
+.admin-dashboard .sidebar ul li a { display: flex; align-items: center; gap: .5rem; color: var(--admin-text); opacity: .9; border-radius: 6px; transition: background .2s ease, opacity .2s ease, transform .06s ease; }
+.admin-dashboard .sidebar ul li a:hover { background: rgba(255,255,255,.06); opacity: 1; }
+.admin-dashboard .sidebar ul li a.active { background: rgba(255,255,255,.08); color: var(--admin-text); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); }
+.admin-dashboard .sidebar ul li a svg { width: 18px; height: 18px; stroke: var(--admin-text); }
+
+.admin-dashboard .main-content { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0)); }
+.admin-dashboard header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+.admin-dashboard header h1 { font-weight: 700; letter-spacing: .02em; }
+
+.btn, .btn-submit { display: inline-flex; align-items: center; gap: .5rem; }
+.btn-outline { background: transparent; color: var(--admin-text); border: 1px solid var(--admin-border); border-radius: 6px; padding: .6rem .9rem; cursor: pointer; transition: border .2s ease, background .2s ease; }
+.btn-outline:hover { border-color: var(--admin-accent); background: rgba(255,152,0,.08); }
+.btn-accent { background: var(--admin-accent); color: #101010; border-radius: 6px; padding: .6rem .9rem; border: none; cursor: pointer; }
+
+.card { background: var(--admin-panel-2); border: 1px solid var(--admin-border); border-radius: 10px; padding: 1rem; }
+
+.admin-dashboard table { background: var(--admin-panel-2); border: 1px solid var(--admin-border); }
+.admin-dashboard table th { background: #262626; color: var(--admin-text); }
+.admin-dashboard table tr:hover td { background: rgba(255,255,255,.02); }
+
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.25rem; }
+.stat { background: var(--admin-panel-2); border: 1px solid var(--admin-border); border-radius: 10px; padding: 1rem; }
+.stat .label { color: var(--admin-muted); font-size: .9rem; }
+.stat .value { font-size: 1.75rem; font-weight: 700; color: var(--admin-accent); }
+
+/* Print views export toolbar */
+.export-toolbar { display: flex; gap: .5rem; justify-content: flex-end; margin: 1rem auto; max-width: 800px; }
+.export-toolbar .btn-outline { padding: .5rem .75rem; }
+@media print { .export-toolbar { display: none !important; } }
+
+/* --- Global mobile friendliness tweaks --- */
+img, video { max-width: 100%; height: auto; }
+
+/* Tame banner size on small screens */
+@media (max-width: 640px) {
+  .banner { font-size: clamp(1.25rem, 6vw, 1.75rem) !important; line-height: 1.2; padding: 0 12px; }
+}
+
+/* Prevent horizontal scrollbars on subpages */
+body[data-namespace]:not([data-namespace="home"]) { overflow-x: hidden; }
+
+/* Preloader logo size for small devices */
+@media (max-width: 480px) {
+  .preloader img.navLogo { width: 48px; }
+}
+
+/* Contact form: avoid square aspect on mobile to fit viewport */
+@media (max-width: 768px) {
+  .contact-form { aspect-ratio: auto; }
+}

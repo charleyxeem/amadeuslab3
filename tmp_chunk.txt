@@ -1,0 +1,73 @@
+                <span class="label">companies served</span>
+              </div>
+            </div>
+          </div>
+
+          <section class="expansion fade-in">
+            <h3 class="section-subtitle">Our Expansion</h3>
+            <div class="expansion__map">
+              <svg viewBox="0 0 845.2 458" id="world-map-svg">
+                <circle cx="826.1" cy="110.3" r="1.9"/>
+                <circle cx="819.3" cy="110.3" r="1.9"/>
+                <circle cx="819.3" cy="117.1" r="1.9"/>
+                <circle cx="812.6" cy="90" r="1.9"/>
+                <circle cx="812.6" cy="103.5" r="1.9"/>
+                <circle cx="812.6" cy="110.3" r="1.9"/>
+                <circle cx="805.8" cy="90" r="1.9"/>
+                <circle cx="805.8" cy="103.5" r="1.9"/>
+                <circle cx="805.8" cy="110.3" r="1.9"/>
+                <circle cx="805.8" cy="117.1" r="1.9"/>
+                <circle cx="805.8" cy="123.9" r="1.9"/>
+                <circle cx="805.8" cy="381.6" r="1.9"/>
+                <circle cx="799" cy="96.7" r="1.9"/>
+                <circle cx="799" cy="103.5" r="1.9"/>
+                <circle cx="799" cy="110.3" r="1.9"/>
+                <circle cx="799" cy="117.1" r="1.9"/>
+                <circle cx="799" cy="123.9" r="1.9"/>
+                <circle cx="799" cy="374.8" r="1.9"/>
+                <circle cx="799" cy="381.6" r="1.9"/>
+                <circle cx="799" cy="388.4" r="1.9"/>
+                <circle cx="792.2" cy="96.7" r="1.9"/>
+                <circle cx="792.2" cy="103.5" r="1.9"/>
+                <circle cx="792.2" cy="110.3" r="1.9"/>
+                <circle cx="792.2" cy="117.1" r="1.9"/>
+                <circle cx="792.2" cy="123.9" r="1.9"/>
+                <circle cx="792.2" cy="368" r="1.9"/>
+                <circle cx="792.2" cy="374.8" r="1.9"/>
+                <circle cx="792.2" cy="381.6" r="1.9"/>
+                <circle cx="792.2" cy="388.4" r="1.9"/>
+                <circle cx="792.2" cy="395.2" r="1.9"/>
+                <circle cx="785.4" cy="96.7" r="1.9"/>
+                <circle cx="785.4" cy="103.5" r="1.9"/>
+                <circle cx="785.4" cy="110.3" r="1.9"/>
+                <circle cx="785.4" cy="117.1" r="1.9"/>
+                <circle cx="785.4" cy="123.9" r="1.9"/>
+                <circle cx="785.4" cy="130.7" r="1.9"/>
+                <circle cx="785.4" cy="395.2" r="1.9"/>
+                <circle cx="785.4" cy="402" r="1.9"/>
+                <circle cx="778.7" cy="96.7" r="1.9"/>
+                <circle cx="778.7" cy="103.5" r="1.9"/>
+                <circle cx="778.7" cy="110.3" r="1.9"/>
+                <circle cx="778.7" cy="117.1" r="1.9"/>
+                <circle cx="778.7" cy="123.9" r="1.9"/>
+                <circle cx="778.7" cy="130.7" r="1.9"/>
+                <circle cx="778.7" cy="334.1" r="1.9"/>
+                <circle cx="778.7" cy="340.9" r="1.9"/>
+                <circle cx="778.7" cy="395.2" r="1.9"/>
+                <circle cx="778.7" cy="402" r="1.9"/>
+                <circle cx="771.9" cy="96.7" r="1.9"/>
+                <circle cx="771.9" cy="103.5" r="1.9"/>
+                <circle cx="771.9" cy="110.3" r="1.9"/>
+                <circle cx="771.9" cy="117.1" r="1.9"/>
+                <circle cx="771.9" cy="123.9" r="1.9"/>
+                <circle cx="771.9" cy="130.7" r="1.9"/>
+                <circle cx="771.9" cy="334.1" r="1.9"/>
+                <circle cx="771.9" cy="340.9" r="1.9"/>
+                <circle cx="765.1" cy="96.7" r="1.9"/>
+                <circle cx="765.1" cy="103.5" r="1.9"/>
+                <circle cx="765.1" cy="110.3" r="1.9"/>
+                <circle cx="765.1" cy="117.1" r="1.9"/>
+                <circle cx="765.1" cy="123.9" r="1.9"/>
+                <circle cx="765.1" cy="130.7" r="1.9"/>
+                <circle cx="765.1" cy="137.4" r="1.9"/>
+                <circle cx="765.1" cy="144.2" r="1.9"/>
