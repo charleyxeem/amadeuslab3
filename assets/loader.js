@@ -114,7 +114,7 @@
     try { showPreloader(); } catch(_) {}
     const token = { label: String(label||'task') };
     pending.add(token);
-    Promise.resolve(promiseLike).catch(()=>{}).finally(() => {
+    Promise.allSettled([promiseLike]).catch(()=>{}).finally(() => {
       pending.delete(token);
       tryHide();
     });
