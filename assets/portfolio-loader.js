@@ -49,7 +49,11 @@ function initPortfolioPage(){
     });
 
   // Keep preloader until portfolio tiles are rendered
-  try { if (window.__preloader && window.__preloader.waitFor) window.__preloader.waitFor('portfolio:data', fetchPromise); } catch(_) {}
+  try {
+    if (window.__preloader && window.__preloader.waitFor) {
+      window.__preloader.waitFor('portfolio:data', Promise.all([fetchPromise]));
+    }
+  } catch(_) {}
 }
 
 document.addEventListener('DOMContentLoaded', () => {

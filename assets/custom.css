@@ -17,8 +17,8 @@
 }
 
 /* About page: left-align title and underline */
-body[data-namespace="about"] .section-title { text-align: left; }
-body[data-namespace="about"] .section-title::after { margin: 10px 0 0; width: 80px; }
+body[data-namespace="about"] .section-title { text-align: center; }
+body[data-namespace="about"] .section-title::after { margin: 10px auto 0; width: 80px; }
 
 /* Common centered content width on subpages */
 .content, .content__container {
@@ -32,7 +32,7 @@ body[data-namespace="about"] .section-title::after { margin: 10px 0 0; width: 80
 .content__about {
     max-width: 800px;
     margin: 0 auto;
-    text-align: left;
+    text-align: center;
 }
 
 .content__about h3 {
@@ -607,7 +607,7 @@ nav { z-index: 1000; position: relative; }
 }
 
 /* Hide old orange overlay dots on the map (About page) */
-.map-highlight { display: none !important; }
+.map-highlight { display: block !important; }
 /* Admin modern styling */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
@@ -675,4 +675,5 @@ body[data-namespace]:not([data-namespace="home"]) { overflow-x: hidden; }
 /* Contact form: avoid square aspect on mobile to fit viewport */
 @media (max-width: 768px) {
   .contact-form { aspect-ratio: auto; }
+  .section-title { font-size: 2rem; }
 }
